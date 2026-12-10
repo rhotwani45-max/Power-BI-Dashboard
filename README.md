@@ -1,6 +1,6 @@
 # Power BI Sales Dashboard
 
-![Dashboard](Dashboard.png)
+![Dashboard](Images/Dashboard.png)
 
 ## About the Project
 This dashboard shows sales performance, including key metrics and trends.
